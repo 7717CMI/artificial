@@ -1,0 +1,81 @@
+{
+  "Global": {
+    "By Offering": {
+      "Hardware": {
+        "Sensors": {},
+        "Actuators": {},
+        "Control Systems": {},
+        "Others (Power Supply, and Communication Modules, etc.)": {}
+      },
+      "Software": {},
+      "Services": {
+        "Integration and Deployment": {},
+        "Maintenance and Support": {},
+        "Training and Consulting Services": {}
+      }
+    },
+    "By Robot Type": {
+      "Industrial Robots": {},
+      "Collaborative Robots (Cobots)": {},
+      "Autonomous Mobile Robots (AMRs)": {},
+      "Service Robots": {}
+    },
+    "By Deployment Mode": {
+      "Cloud": {},
+      "On-premises": {}
+    },
+    "By Application": {
+      "Assembly Line Automation": {},
+      "Quality Inspection": {},
+      "Drug Discovery and Pharmaceutical Manufacturing": {},
+      "Automated Guided Vehicles (AGVs) and Drones": {},
+      "Customer Service and Support": {},
+      "Material Handling": {},
+      "Others (Educational Robots, Cleaning and Maintenance, etc.)": {}
+    },
+    "By End-use Industry": {
+      "Automotive": {},
+      "Healthcare and Pharmaceuticals": {},
+      "Retail and E-commerce": {},
+      "Food and Beverage": {},
+      "Military and Defense": {},
+      "Logistics and Warehousing": {},
+      "Others (Agriculture, Construction, etc.)": {}
+    },
+    "By Region": {
+      "North America": {
+        "U.S.": {},
+        "Canada": {}
+      },
+      "Europe": {
+        "Germany": {},
+        "U.K.": {},
+        "Italy": {},
+        "France": {},
+        "Spain": {},
+        "Russia": {},
+        "Rest of Europe": {}
+      },
+      "Asia Pacific": {
+        "China": {},
+        "Japan": {},
+        "India": {},
+        "South Korea": {},
+        "ASEAN": {},
+        "Australia": {},
+        "Rest of Asia Pacific": {}
+      },
+      "Middle East & Africa": {
+        "GCC": {},
+        "South Africa": {},
+        "Rest of Middle East & Africa": {}
+      },
+      "Latin America": {
+        "Brazil": {},
+        "Argentina": {},
+        "Mexico": {},
+        "Rest of Latin America": {}
+      }
+    }
+  }
+}
